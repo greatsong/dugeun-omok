@@ -1,0 +1,190 @@
+{
+ "black": "claude",
+ "white": "gpt",
+ "opening": 0,
+ "moves": [
+  "H8",
+  "H9",
+  "G10",
+  "G9",
+  "I9",
+  "H10",
+  "J10",
+  "K11",
+  "J9",
+  "I11",
+  "J12",
+  "J11",
+  "H11",
+  "I10",
+  "G8",
+  "L11",
+  "M11",
+  "K12",
+  "L13",
+  "F8",
+  "E7",
+  "K10",
+  "K9",
+  "L10",
+  "F9",
+  "I12",
+  "L9",
+  "M9",
+  "G7",
+  "F6",
+  "H7",
+  "I6",
+  "F7",
+  "I7",
+  "D7"
+ ],
+ "events": [],
+ "times": [
+  {
+   "who": "gpt",
+   "sec": 8.1
+  },
+  {
+   "who": "claude",
+   "sec": 8.3
+  },
+  {
+   "who": "gpt",
+   "sec": 16.0
+  },
+  {
+   "who": "claude",
+   "sec": 12.5
+  },
+  {
+   "who": "gpt",
+   "sec": 17.8
+  },
+  {
+   "who": "claude",
+   "sec": 17.1
+  },
+  {
+   "who": "gpt",
+   "sec": 17.4
+  },
+  {
+   "who": "claude",
+   "sec": 17.1
+  },
+  {
+   "who": "gpt",
+   "sec": 17.6
+  },
+  {
+   "who": "claude",
+   "sec": 13.5
+  },
+  {
+   "who": "gpt",
+   "sec": 31.0
+  },
+  {
+   "who": "claude",
+   "sec": 21.8
+  },
+  {
+   "who": "gpt",
+   "sec": 22.7
+  },
+  {
+   "who": "claude",
+   "sec": 7.0
+  },
+  {
+   "who": "gpt",
+   "sec": 20.9
+  },
+  {
+   "who": "claude",
+   "sec": 10.8
+  },
+  {
+   "who": "gpt",
+   "sec": 23.3
+  },
+  {
+   "who": "claude",
+   "sec": 8.8
+  },
+  {
+   "who": "gpt",
+   "sec": 29.7
+  },
+  {
+   "who": "claude",
+   "sec": 20.6
+  },
+  {
+   "who": "gpt",
+   "sec": 31.8
+  },
+  {
+   "who": "claude",
+   "sec": 43.9
+  },
+  {
+   "who": "gpt",
+   "sec": 19.1
+  },
+  {
+   "who": "claude",
+   "sec": 27.1
+  },
+  {
+   "who": "gpt",
+   "sec": 10.3
+  },
+  {
+   "who": "claude",
+   "sec": 45.9
+  },
+  {
+   "who": "gpt",
+   "sec": 12.3
+  },
+  {
+   "who": "claude",
+   "sec": 39.6
+  },
+  {
+   "who": "gpt",
+   "sec": 23.8
+  },
+  {
+   "who": "claude",
+   "sec": 33.4
+  },
+  {
+   "who": "gpt",
+   "sec": 15.3
+  },
+  {
+   "who": "claude",
+   "sec": 6.7
+  }
+ ],
+ "missed_win": {
+  "claude": 0,
+  "gpt": 0
+ },
+ "missed_block": {
+  "claude": 0,
+  "gpt": 0
+ },
+ "invalid": {
+  "claude": 0,
+  "gpt": 0
+ },
+ "start": "2026-12-14 23:21:32",
+ "winner": "black",
+ "why": "다섯",
+ "end": "2026-12-14 23:32:23",
+ "plies": 35
+}

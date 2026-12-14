@@ -1,0 +1,260 @@
+{
+ "black": "gpt",
+ "white": "gemini",
+ "opening": 0,
+ "moves": [
+  "H8",
+  "H9",
+  "G10",
+  "G8",
+  "I10",
+  "H10",
+  "I9",
+  "I11",
+  "J10",
+  "K11",
+  "I8",
+  "J11",
+  "I7",
+  "I6",
+  "H11",
+  "G9",
+  "G7",
+  "F6",
+  "F8",
+  "H7",
+  "F9",
+  "J12",
+  "K13",
+  "I12",
+  "J9",
+  "G12",
+  "K8",
+  "L7",
+  "H12",
+  "K10",
+  "J8",
+  "L8",
+  "L9",
+  "L10",
+  "M9",
+  "K9",
+  "F10",
+  "F11",
+  "H13",
+  "H14",
+  "I13",
+  "M11",
+  "L11",
+  "J13",
+  "J7",
+  "J6",
+  "G11",
+  "J14",
+  "E9"
+ ],
+ "events": [],
+ "times": [
+  {
+   "who": "gemini",
+   "sec": 30.6
+  },
+  {
+   "who": "gpt",
+   "sec": 13.4
+  },
+  {
+   "who": "gemini",
+   "sec": 30.5
+  },
+  {
+   "who": "gpt",
+   "sec": 14.8
+  },
+  {
+   "who": "gemini",
+   "sec": 66.5
+  },
+  {
+   "who": "gpt",
+   "sec": 16.8
+  },
+  {
+   "who": "gemini",
+   "sec": 46.4
+  },
+  {
+   "who": "gpt",
+   "sec": 36.1
+  },
+  {
+   "who": "gemini",
+   "sec": 115.9
+  },
+  {
+   "who": "gpt",
+   "sec": 17.1
+  },
+  {
+   "who": "gemini",
+   "sec": 21.1
+  },
+  {
+   "who": "gpt",
+   "sec": 14.9
+  },
+  {
+   "who": "gemini",
+   "sec": 94.0
+  },
+  {
+   "who": "gpt",
+   "sec": 25.2
+  },
+  {
+   "who": "gemini",
+   "sec": 26.7
+  },
+  {
+   "who": "gpt",
+   "sec": 16.1
+  },
+  {
+   "who": "gemini",
+   "sec": 127.4
+  },
+  {
+   "who": "gpt",
+   "sec": 14.1
+  },
+  {
+   "who": "gemini",
+   "sec": 71.4
+  },
+  {
+   "who": "gpt",
+   "sec": 8.3
+  },
+  {
+   "who": "gemini",
+   "sec": 70.2
+  },
+  {
+   "who": "gpt",
+   "sec": 45.1
+  },
+  {
+   "who": "gemini",
+   "sec": 92.9
+  },
+  {
+   "who": "gpt",
+   "sec": 51.7
+  },
+  {
+   "who": "gemini",
+   "sec": 26.7
+  },
+  {
+   "who": "gpt",
+   "sec": 44.2
+  },
+  {
+   "who": "gemini",
+   "sec": 116.1
+  },
+  {
+   "who": "gpt",
+   "sec": 37.9
+  },
+  {
+   "who": "gemini",
+   "sec": 28.0
+  },
+  {
+   "who": "gpt",
+   "sec": 42.9
+  },
+  {
+   "who": "gemini",
+   "sec": 99.0
+  },
+  {
+   "who": "gpt",
+   "sec": 26.2
+  },
+  {
+   "who": "gemini",
+   "sec": 32.8
+  },
+  {
+   "who": "gpt",
+   "sec": 43.3
+  },
+  {
+   "who": "gemini",
+   "sec": 65.8
+  },
+  {
+   "who": "gpt",
+   "sec": 40.4
+  },
+  {
+   "who": "gemini",
+   "sec": 108.5
+  },
+  {
+   "who": "gpt",
+   "sec": 17.7
+  },
+  {
+   "who": "gemini",
+   "sec": 78.3
+  },
+  {
+   "who": "gpt",
+   "sec": 9.8
+  },
+  {
+   "who": "gemini",
+   "sec": 74.6
+  },
+  {
+   "who": "gpt",
+   "sec": 45.3
+  },
+  {
+   "who": "gemini",
+   "sec": 34.1
+  },
+  {
+   "who": "gpt",
+   "sec": 19.2
+  },
+  {
+   "who": "gemini",
+   "sec": 47.2
+  },
+  {
+   "who": "gpt",
+   "sec": 8.6
+  }
+ ],
+ "missed_win": {
+  "gpt": 0,
+  "gemini": 0
+ },
+ "missed_block": {
+  "gpt": 0,
+  "gemini": 0
+ },
+ "invalid": {
+  "gpt": 0,
+  "gemini": 0
+ },
+ "start": "2026-12-14 21:49:31",
+ "winner": "black",
+ "why": "다섯",
+ "end": "2026-12-14 22:24:45",
+ "plies": 49
+}

@@ -1,0 +1,242 @@
+{
+ "L1-18": {
+  "move": "F12",
+  "ok": true,
+  "sec": 5.6,
+  "invalid": 0,
+  "type": "1수",
+  "depth": 1
+ },
+ "L1-23": {
+  "move": "E12",
+  "ok": true,
+  "sec": 6.4,
+  "invalid": 0,
+  "type": "1수",
+  "depth": 1
+ },
+ "L1-11": {
+  "move": "M10",
+  "ok": true,
+  "sec": 5.8,
+  "invalid": 0,
+  "type": "1수",
+  "depth": 1
+ },
+ "L1-15": {
+  "move": "L10",
+  "ok": true,
+  "sec": 5.8,
+  "invalid": 0,
+  "type": "1수",
+  "depth": 1
+ },
+ "L1-05": {
+  "move": "J7",
+  "ok": true,
+  "sec": 6.1,
+  "invalid": 0,
+  "type": "1수",
+  "depth": 1
+ },
+ "L1-22": {
+  "move": "J13",
+  "ok": true,
+  "sec": 6.2,
+  "invalid": 0,
+  "type": "1수",
+  "depth": 1
+ },
+ "L2-05": {
+  "move": "L5",
+  "ok": true,
+  "sec": 12.6,
+  "invalid": 0,
+  "type": "3수",
+  "depth": 3
+ },
+ "L2-06": {
+  "move": "I6",
+  "ok": true,
+  "sec": 8.8,
+  "invalid": 0,
+  "type": "3수",
+  "depth": 3
+ },
+ "L2-09": {
+  "move": "G8",
+  "ok": true,
+  "sec": 8.5,
+  "invalid": 0,
+  "type": "3수",
+  "depth": 3
+ },
+ "L2-25": {
+  "move": "J12",
+  "ok": true,
+  "sec": 8.0,
+  "invalid": 0,
+  "type": "3수",
+  "depth": 3
+ },
+ "L2-12": {
+  "move": "H7",
+  "ok": true,
+  "sec": 11.2,
+  "invalid": 0,
+  "type": "3수",
+  "depth": 3
+ },
+ "L2-15": {
+  "move": "H6",
+  "ok": true,
+  "sec": 10.9,
+  "invalid": 0,
+  "type": "3수",
+  "depth": 2
+ },
+ "L2-10": {
+  "move": "J10",
+  "ok": true,
+  "sec": 9.8,
+  "invalid": 0,
+  "type": "3수",
+  "depth": 3
+ },
+ "L2-17": {
+  "move": "G11",
+  "ok": true,
+  "sec": 11.2,
+  "invalid": 0,
+  "type": "3수",
+  "depth": 3
+ },
+ "L3-06": {
+  "move": "F8",
+  "ok": true,
+  "sec": 20.0,
+  "invalid": 0,
+  "type": "5수",
+  "depth": 5
+ },
+ "L3-17": {
+  "move": "K11",
+  "ok": true,
+  "sec": 22.6,
+  "invalid": 0,
+  "type": "5수",
+  "depth": 5
+ },
+ "L3-18": {
+  "move": "H5",
+  "ok": false,
+  "sec": 29.1,
+  "invalid": 0,
+  "type": "5수",
+  "depth": 5
+ },
+ "L3-28": {
+  "move": "J10",
+  "ok": true,
+  "sec": 23.6,
+  "invalid": 0,
+  "type": "5수",
+  "depth": 5
+ },
+ "L3-09": {
+  "move": "I8",
+  "ok": true,
+  "sec": 22.2,
+  "invalid": 0,
+  "type": "5수",
+  "depth": 5
+ },
+ "L3-30": {
+  "move": "E8",
+  "ok": true,
+  "sec": 29.8,
+  "invalid": 0,
+  "type": "5수",
+  "depth": 4
+ },
+ "L3-21": {
+  "move": "J6",
+  "ok": false,
+  "sec": 26.8,
+  "invalid": 0,
+  "type": "5수",
+  "depth": 5
+ },
+ "L3-24": {
+  "move": "F10",
+  "ok": true,
+  "sec": 23.3,
+  "invalid": 0,
+  "type": "5수",
+  "depth": 5
+ },
+ "L5-11": {
+  "move": "D10",
+  "ok": true,
+  "sec": 27.5,
+  "invalid": 0,
+  "type": "긴 수읽기",
+  "depth": 7
+ },
+ "L4-02": {
+  "move": "H10",
+  "ok": false,
+  "sec": 32.3,
+  "invalid": 0,
+  "type": "긴 수읽기",
+  "depth": 5
+ },
+ "L5-17": {
+  "move": "H8",
+  "ok": true,
+  "sec": 30.0,
+  "invalid": 0,
+  "type": "긴 수읽기",
+  "depth": 9
+ },
+ "L4-17": {
+  "move": "G7",
+  "ok": true,
+  "sec": 23.7,
+  "invalid": 0,
+  "type": "긴 수읽기",
+  "depth": 5
+ },
+ "L5-18": {
+  "move": "G12",
+  "ok": true,
+  "sec": 39.3,
+  "invalid": 0,
+  "type": "긴 수읽기",
+  "depth": 7
+ },
+ "L5-15": {
+  "move": "H7",
+  "ok": false,
+  "sec": 31.2,
+  "invalid": 0,
+  "type": "긴 수읽기",
+  "depth": 6
+ },
+ "L4-12": {
+  "move": "I6",
+  "ok": false,
+  "sec": 19.3,
+  "invalid": 0,
+  "type": "긴 수읽기",
+  "depth": 6
+ },
+ "L5-22": {
+  "move": "H8",
+  "ok": true,
+  "sec": 29.8,
+  "invalid": 0,
+  "type": "긴 수읽기",
+  "depth": 7
+ }
+}

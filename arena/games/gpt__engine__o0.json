@@ -1,0 +1,145 @@
+{
+ "black": "gpt",
+ "white": "engine",
+ "opening": 0,
+ "moves": [
+  "H8",
+  "H9",
+  "G10",
+  "I8",
+  "G9",
+  "G8",
+  "F10",
+  "E11",
+  "H10",
+  "E10",
+  "I10",
+  "J10",
+  "I7",
+  "J6",
+  "F8",
+  "I11",
+  "F9",
+  "F7",
+  "E9",
+  "E7",
+  "D9",
+  "C9",
+  "G11",
+  "E6",
+  "H12",
+  "D5"
+ ],
+ "events": [],
+ "times": [
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 11.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 10.7
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 15.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 19.9
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 42.6
+  },
+  {
+   "who": "engine",
+   "sec": 0.6
+  },
+  {
+   "who": "gpt",
+   "sec": 21.0
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 10.6
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "gpt",
+   "sec": 44.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "gpt",
+   "sec": 49.7
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "gpt",
+   "sec": 22.0
+  },
+  {
+   "who": "engine",
+   "sec": 0.4
+  },
+  {
+   "who": "gpt",
+   "sec": 12.4
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  }
+ ],
+ "missed_win": {
+  "gpt": 0,
+  "engine": 0
+ },
+ "missed_block": {
+  "gpt": 1,
+  "engine": 0
+ },
+ "invalid": {
+  "gpt": 0,
+  "engine": 0
+ },
+ "start": "2026-12-14 23:17:10",
+ "winner": "white",
+ "why": "다섯",
+ "end": "2026-12-14 23:21:32",
+ "plies": 26
+}

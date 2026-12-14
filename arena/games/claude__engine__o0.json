@@ -1,0 +1,365 @@
+{
+ "black": "claude",
+ "white": "engine",
+ "opening": 0,
+ "moves": [
+  "H8",
+  "H9",
+  "G10",
+  "I8",
+  "G9",
+  "G8",
+  "F10",
+  "E11",
+  "E10",
+  "H10",
+  "F9",
+  "F8",
+  "H11",
+  "E8",
+  "G11",
+  "G12",
+  "D8",
+  "E9",
+  "F11",
+  "I7",
+  "I10",
+  "I11",
+  "D10",
+  "C10",
+  "D9",
+  "D7",
+  "E12",
+  "F12",
+  "C12",
+  "D11",
+  "E14",
+  "D13",
+  "H12",
+  "C8",
+  "H13",
+  "I12",
+  "I13",
+  "J14",
+  "G13",
+  "F13",
+  "J12",
+  "H14",
+  "J10",
+  "J13",
+  "K11",
+  "I9",
+  "K10",
+  "L10",
+  "K12",
+  "K13",
+  "J9",
+  "K8",
+  "J8",
+  "J11",
+  "L12",
+  "J7",
+  "I6",
+  "H7",
+  "K7",
+  "K6",
+  "L5",
+  "F7",
+  "G7",
+  "E6",
+  "D5",
+  "E5",
+  "E7",
+  "F5",
+  "G4",
+  "B9"
+ ],
+ "events": [],
+ "times": [
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 8.7
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 10.5
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 30.4
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 30.0
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 34.0
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 82.4
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 71.0
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 68.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "claude",
+   "sec": 77.8
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 74.8
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 40.5
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "claude",
+   "sec": 97.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.3
+  },
+  {
+   "who": "claude",
+   "sec": 86.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 89.8
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 51.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 48.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "claude",
+   "sec": 126.8
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 66.3
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 56.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 77.3
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 54.8
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "claude",
+   "sec": 56.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 86.9
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 104.0
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 68.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 96.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 126.3
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "claude",
+   "sec": 67.9
+  },
+  {
+   "who": "engine",
+   "sec": 0.3
+  },
+  {
+   "who": "claude",
+   "sec": 18.9
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "claude",
+   "sec": 25.8
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 27.5
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 21.7
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "claude",
+   "sec": 90.6
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  }
+ ],
+ "missed_win": {
+  "claude": 0,
+  "engine": 0
+ },
+ "missed_block": {
+  "claude": 0,
+  "engine": 0
+ },
+ "invalid": {
+  "claude": 0,
+  "engine": 0
+ },
+ "start": "2026-12-14 22:36:39",
+ "winner": "white",
+ "why": "다섯",
+ "end": "2026-12-14 23:11:15",
+ "plies": 70
+}

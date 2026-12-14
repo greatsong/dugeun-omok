@@ -1,0 +1,235 @@
+{
+ "black": "gpt",
+ "white": "claude",
+ "opening": 0,
+ "moves": [
+  "H8",
+  "H9",
+  "G10",
+  "G9",
+  "I9",
+  "H10",
+  "J10",
+  "G7",
+  "K11",
+  "L12",
+  "G8",
+  "F8",
+  "I11",
+  "J11",
+  "I10",
+  "I8",
+  "K9",
+  "H12",
+  "K10",
+  "K8",
+  "I12",
+  "I13",
+  "L10",
+  "M10",
+  "H11",
+  "J13",
+  "F9",
+  "E8",
+  "L9",
+  "L8",
+  "M9",
+  "J9",
+  "E7",
+  "N8",
+  "J8",
+  "M11",
+  "I7",
+  "H6",
+  "E9",
+  "J14",
+  "G11",
+  "K13",
+  "N10",
+  "I15"
+ ],
+ "events": [],
+ "times": [
+  {
+   "who": "claude",
+   "sec": 8.3
+  },
+  {
+   "who": "gpt",
+   "sec": 8.5
+  },
+  {
+   "who": "claude",
+   "sec": 13.0
+  },
+  {
+   "who": "gpt",
+   "sec": 18.8
+  },
+  {
+   "who": "claude",
+   "sec": 11.9
+  },
+  {
+   "who": "gpt",
+   "sec": 23.6
+  },
+  {
+   "who": "claude",
+   "sec": 6.3
+  },
+  {
+   "who": "gpt",
+   "sec": 21.8
+  },
+  {
+   "who": "claude",
+   "sec": 15.2
+  },
+  {
+   "who": "gpt",
+   "sec": 12.8
+  },
+  {
+   "who": "claude",
+   "sec": 16.2
+  },
+  {
+   "who": "gpt",
+   "sec": 16.6
+  },
+  {
+   "who": "claude",
+   "sec": 17.5
+  },
+  {
+   "who": "gpt",
+   "sec": 22.9
+  },
+  {
+   "who": "claude",
+   "sec": 18.5
+  },
+  {
+   "who": "gpt",
+   "sec": 27.2
+  },
+  {
+   "who": "claude",
+   "sec": 25.6
+  },
+  {
+   "who": "gpt",
+   "sec": 37.8
+  },
+  {
+   "who": "claude",
+   "sec": 9.1
+  },
+  {
+   "who": "gpt",
+   "sec": 20.3
+  },
+  {
+   "who": "claude",
+   "sec": 8.5
+  },
+  {
+   "who": "gpt",
+   "sec": 25.8
+  },
+  {
+   "who": "claude",
+   "sec": 26.6
+  },
+  {
+   "who": "gpt",
+   "sec": 30.3
+  },
+  {
+   "who": "claude",
+   "sec": 22.1
+  },
+  {
+   "who": "gpt",
+   "sec": 50.2
+  },
+  {
+   "who": "claude",
+   "sec": 96.2
+  },
+  {
+   "who": "gpt",
+   "sec": 17.5
+  },
+  {
+   "who": "claude",
+   "sec": 12.7
+  },
+  {
+   "who": "gpt",
+   "sec": 21.7
+  },
+  {
+   "who": "claude",
+   "sec": 32.0
+  },
+  {
+   "who": "gpt",
+   "sec": 40.6
+  },
+  {
+   "who": "claude",
+   "sec": 25.6
+  },
+  {
+   "who": "gpt",
+   "sec": 31.6
+  },
+  {
+   "who": "claude",
+   "sec": 17.5
+  },
+  {
+   "who": "gpt",
+   "sec": 35.0
+  },
+  {
+   "who": "claude",
+   "sec": 55.4
+  },
+  {
+   "who": "gpt",
+   "sec": 35.2
+  },
+  {
+   "who": "claude",
+   "sec": 29.3
+  },
+  {
+   "who": "gpt",
+   "sec": 13.3
+  },
+  {
+   "who": "claude",
+   "sec": 10.1
+  }
+ ],
+ "missed_win": {
+  "gpt": 0,
+  "claude": 0
+ },
+ "missed_block": {
+  "gpt": 0,
+  "claude": 0
+ },
+ "invalid": {
+  "gpt": 0,
+  "claude": 0
+ },
+ "start": "2026-12-14 23:32:23",
+ "winner": "white",
+ "why": "다섯",
+ "end": "2026-12-14 23:48:52",
+ "plies": 44
+}

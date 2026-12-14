@@ -1,0 +1,150 @@
+{
+ "black": "gemini",
+ "white": "engine",
+ "opening": 0,
+ "moves": [
+  "H8",
+  "H9",
+  "G10",
+  "I8",
+  "G9",
+  "G8",
+  "F10",
+  "E11",
+  "I10",
+  "H10",
+  "F9",
+  "I7",
+  "H11",
+  "E8",
+  "I12",
+  "J13",
+  "I11",
+  "I13",
+  "F11",
+  "F12",
+  "G11",
+  "J11",
+  "G12",
+  "G13",
+  "F13",
+  "J9",
+  "E14"
+ ],
+ "events": [],
+ "times": [
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 23.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 27.7
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 62.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 68.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 57.7
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 85.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 118.8
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 129.5
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 45.5
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 43.0
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 40.0
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gemini",
+   "sec": 26.9
+  }
+ ],
+ "missed_win": {
+  "gemini": 0,
+  "engine": 0
+ },
+ "missed_block": {
+  "gemini": 0,
+  "engine": 0
+ },
+ "invalid": {
+  "gemini": 0,
+  "engine": 0
+ },
+ "start": "2026-12-15 02:34:50",
+ "winner": "black",
+ "why": "다섯",
+ "end": "2026-12-15 02:46:59",
+ "plies": 27
+}

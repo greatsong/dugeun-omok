@@ -1,0 +1,105 @@
+{
+ "black": "claude",
+ "white": "gemini",
+ "opening": 0,
+ "moves": [
+  "H8",
+  "H9",
+  "G10",
+  "G9",
+  "I9",
+  "H10",
+  "J10",
+  "K11",
+  "I8",
+  "I11",
+  "F8",
+  "G8",
+  "J9",
+  "J11",
+  "L11",
+  "I10",
+  "K12",
+  "F7"
+ ],
+ "events": [],
+ "times": [
+  {
+   "who": "gemini",
+   "sec": 18.5
+  },
+  {
+   "who": "claude",
+   "sec": 10.7
+  },
+  {
+   "who": "gemini",
+   "sec": 40.8
+  },
+  {
+   "who": "claude",
+   "sec": 10.5
+  },
+  {
+   "who": "gemini",
+   "sec": 38.3
+  },
+  {
+   "who": "claude",
+   "sec": 20.1
+  },
+  {
+   "who": "gemini",
+   "sec": 45.2
+  },
+  {
+   "who": "claude",
+   "sec": 14.4
+  },
+  {
+   "who": "gemini",
+   "sec": 77.5
+  },
+  {
+   "who": "claude",
+   "sec": 25.4
+  },
+  {
+   "who": "gemini",
+   "sec": 45.9
+  },
+  {
+   "who": "claude",
+   "sec": 71.2
+  },
+  {
+   "who": "gemini",
+   "sec": 29.6
+  },
+  {
+   "who": "claude",
+   "sec": 11.7
+  },
+  {
+   "who": "gemini",
+   "sec": 16.7
+  }
+ ],
+ "missed_win": {
+  "claude": 0,
+  "gemini": 0
+ },
+ "missed_block": {
+  "claude": 0,
+  "gemini": 0
+ },
+ "invalid": {
+  "claude": 0,
+  "gemini": 0
+ },
+ "start": "2026-12-15 02:46:59",
+ "winner": "white",
+ "why": "다섯",
+ "end": "2026-12-15 02:54:55",
+ "plies": 18
+}

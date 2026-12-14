@@ -1,0 +1,175 @@
+{
+ "black": "engine",
+ "white": "gpt",
+ "opening": 0,
+ "moves": [
+  "H8",
+  "H9",
+  "G10",
+  "I9",
+  "J9",
+  "I10",
+  "I7",
+  "G8",
+  "J11",
+  "F7",
+  "E6",
+  "G9",
+  "E9",
+  "F8",
+  "I11",
+  "F9",
+  "F6",
+  "H7",
+  "I6",
+  "G6",
+  "G7",
+  "E5",
+  "F10",
+  "F5",
+  "E4",
+  "E10",
+  "D11",
+  "H5",
+  "I4",
+  "G5",
+  "D5",
+  "I5"
+ ],
+ "events": [],
+ "times": [
+  {
+   "who": "gpt",
+   "sec": 8.1
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 12.7
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 14.8
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 23.5
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 34.9
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 25.4
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 19.6
+  },
+  {
+   "who": "engine",
+   "sec": 2.0
+  },
+  {
+   "who": "gpt",
+   "sec": 47.5
+  },
+  {
+   "who": "engine",
+   "sec": 2.6
+  },
+  {
+   "who": "gpt",
+   "sec": 45.3
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 20.4
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 31.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.2
+  },
+  {
+   "who": "gpt",
+   "sec": 31.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 17.2
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 10.7
+  },
+  {
+   "who": "engine",
+   "sec": 0.1
+  },
+  {
+   "who": "gpt",
+   "sec": 6.8
+  }
+ ],
+ "missed_win": {
+  "engine": 0,
+  "gpt": 0
+ },
+ "missed_block": {
+  "engine": 0,
+  "gpt": 0
+ },
+ "invalid": {
+  "engine": 0,
+  "gpt": 0
+ },
+ "start": "2026-12-14 23:11:15",
+ "winner": "white",
+ "why": "다섯",
+ "end": "2026-12-14 23:17:10",
+ "plies": 32
+}

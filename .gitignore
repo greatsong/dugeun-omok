@@ -1,0 +1,11 @@
+.DS_Store
+tools/out/
+arena/games/*.part
+arena/*.log
+__pycache__/
+backup_1215/
+.claude/
+arena/games_void/
+arena/qt_*.txt
+tools/*.log
+tools/*.before_*.js
